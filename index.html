@@ -19,7 +19,7 @@ body{background:var(--ink);color:var(--text);font:16px/1.7 Inter,system-ui,sans-
  radial-gradient(40% 35% at 45% 40%,rgba(20,62,66,.35),transparent 70%),
  linear-gradient(160deg,#0c0f18,#07080c 55%,#0d0709)}
 .grain{z-index:-2;opacity:.22;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.glow{z-index:-1;background:radial-gradient(600px circle at var(--x) var(--y),rgba(116,138,150,.24),rgba(116,138,150,.08) 40%,transparent 72%)}
+.glow{z-index:-1;background:radial-gradient(420px circle at var(--x) var(--y),rgba(116,138,150,.12),rgba(116,138,150,.04) 45%,transparent 72%)}
 .petals{z-index:5;overflow:hidden}
 .petals i{position:absolute;top:-5%;width:11px;height:15px;border-radius:80% 0 70% 0;background:linear-gradient(135deg,#8c3b2c,#2c0f0b);box-shadow:0 3px 8px #0008;opacity:.75;animation:fall linear infinite}
 @keyframes fall{to{transform:translate(-140px,112vh) rotate(560deg)}}
@@ -48,15 +48,12 @@ h3{font:500 .75rem Inter,sans-serif;letter-spacing:.22em;text-transform:uppercas
 @media(prefers-reduced-motion:reduce){.petals{display:none}html{scroll-behavior:auto}.card{transition:none}}
 
 /* worn and broken */
-h1{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .14' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -9 0 0 0 5.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .14' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -9 0 0 0 5.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E")}
+h1{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .14' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -9 0 0 0 6.7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .14' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -9 0 0 0 6.7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E")}
 h1{text-transform:uppercase;letter-spacing:.04em;font-size:clamp(2.6rem,5vw,3.8rem)}
 .smoke{position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.22;mix-blend-mode:screen;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1600' height='1000'%3E%3Cfilter id='s'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.0035 .006' numOctaves='5' seed='3'/%3E%3CfeColorMatrix values='0 0 0 0 .55  0 0 0 0 .50  0 0 0 0 .43  2.2 0 0 0 -1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23s)'/%3E%3C/svg%3E") center/cover}
-.shard{position:fixed;z-index:-1;pointer-events:none;background:linear-gradient(150deg,#6a6257,#25221f 55%,#0c0b0b);opacity:.7;animation:drift ease-in-out infinite alternate}
-@keyframes drift{to{transform:translateY(-26px) rotate(9deg)}}
 .card{border:0;border-radius:0;clip-path:polygon(0 3%,3% 0,38% 1.2%,41% 0,97% .8%,100% 6%,99% 47%,100% 52%,99.2% 96%,95% 100%,63% 98.8%,60% 100%,4% 99%,0 93%,.8% 58%,0 54%);background:linear-gradient(115deg,transparent 62%,#a8936b14 62.2%,transparent 62.6%),linear-gradient(155deg,rgba(48,43,39,.82),rgba(12,11,12,.9))}
 .card:hover{box-shadow:none;background-color:#2a2420}
 h3::after{content:"";display:block;height:1px;margin-top:10px;background:linear-gradient(90deg,var(--gold),#a8936b33 30%,transparent 31%,transparent 34%,#a8936b66 35%,transparent 70%)}
-@media(prefers-reduced-motion:reduce){.shard{animation:none}}
 .links a{color:var(--muted);transition:color .25s,transform .25s}
 .links a:hover{color:var(--gold-hi);transform:translateY(-3px)}
 
@@ -71,24 +68,55 @@ h4 a{color:inherit;text-decoration:none}
 .pills li{font-size:.75rem;padding:2px 12px;border-radius:99px;background:#a8936b1c;color:var(--gold-hi)}
 @media(hover:hover){.list:hover .row{opacity:.45}.list .row:hover{opacity:1;background:#d8ccb00b;box-shadow:inset 0 1px #d8ccb01a}.row:hover h4{color:var(--gold-hi)}}
 @media(max-width:560px){.row{grid-template-columns:1fr}}
+
+/* one worn-bronze style for every heading */
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;text-transform:uppercase;letter-spacing:.05em;line-height:1.3;color:transparent;background:linear-gradient(180deg,#f1e9d4,#c6b48c 60%,#94825f);-webkit-background-clip:text;background-clip:text;-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .14' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -9 0 0 0 6.7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .14' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -9 0 0 0 6.7'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E")}
+h2{font-size:1.25rem}
+h3{font-size:1.15rem;letter-spacing:.14em}
+h4{font-size:1.1rem}
+@media(hover:hover){.row:hover h4{color:transparent;filter:brightness(1.15)}}
+h2,h3,h4{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .14' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -9 0 0 0 7.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='120'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.09 .14' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -9 0 0 0 7.1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E")}
+
+/* separate pages */
+.top{position:sticky;top:0;z-index:4;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;height:auto;padding:20px max(28px,calc((100vw - 1064px)/2));flex-direction:row;background:linear-gradient(#07080cf2,#07080cb0 70%,transparent)}
+.brand{font:700 1.5rem var(--serif);letter-spacing:.1em;text-decoration:none;color:var(--gold-hi)}
+.top nav{display:flex;flex-wrap:wrap;gap:28px;margin:0}
+.top nav a::before{display:none}
+.top nav a{border-bottom:1px solid transparent;padding:4px 0}
+.top nav a:hover,.top nav a[aria-current]{color:var(--gold-hi);border-bottom-color:var(--gold)}
+main{max-width:1064px;margin:auto;padding:56px 28px 96px}
+.page{display:none;margin:0;outline:0}
+.page.on{display:block;animation:in .5s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.hero{min-height:68vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px}
+.hero h1{font-size:clamp(3rem,10vw,6.5rem)}
+.hero .lead{margin:0}
+.hero .links{margin:18px 0}
+.go{font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none}
+.page>h3{font-size:1.8rem}
+.big-text{font:500 1.7rem/1.6 var(--serif);max-width:36ch}
+.project{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center;margin:40px 0 88px}
+.project:nth-of-type(even)>svg{order:2}
+.project .thumb{width:100%;padding:24px}
+.project h4{font-size:1.6rem}
+dt{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:16px}
+dd{margin:0;color:var(--muted)}
+@media(max-width:700px){.project{grid-template-columns:1fr;gap:20px}.project:nth-of-type(even)>svg{order:0}.top nav{gap:16px}}
+@media(prefers-reduced-motion:reduce){.page.on{animation:none}}
 </style>
 </head>
 <body>
 <div class="sky"></div><div class="grain"></div><div class="smoke"></div><div class="glow"></div><div class="petals" aria-hidden="true"></div>
-<div class="wrap">
-<header>
-  <h1>Ayush Joshi</h1>
-  <h2>Data &amp; Business Analytics</h2>
-  <p class="lead">I turn messy data into clear answers.</p>
-  <nav><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#beyond">Beyond work</a></nav>
-  <div class="links"><a href="https://www.linkedin.com/in/ayushjoshi" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/ayushjoshi8302-ops" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a><a href="mailto:ayushjagdish.joshi@alumni.esade.edu" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></g></svg></a></div>
-</header>
+<header class="top"><a class="brand" href="#home">AJ</a><nav><a href="#about">About me</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#beyond">Beyond work</a></nav></header>
 <main>
-  <section id="about">
-    <h3>About</h3>
-    <p>I am from India and now study MSc Business Analytics at Esade in Barcelona. Before this, I studied business in Bengaluru, worked at EY in Mumbai, and ran a large data project at Sprint-Tech.</p>
-  </section>
-  <section id="experience">
+<section class="page" data-page="home" tabindex="-1">
+<div class="hero"><h1>Ayush Joshi</h1><h2>Data &amp; Business Analytics</h2><p class="lead">I turn messy data into clear answers.</p><div class="links"><a href="https://www.linkedin.com/in/ayushjoshi" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a href="https://github.com/ayushjoshi8302-ops" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a><a href="mailto:ayushjagdish.joshi@alumni.esade.edu" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></g></svg></a></div><p><a class="go" href="#projects">See my projects →</a></p></div>
+</section>
+<section class="page" data-page="about" tabindex="-1">
+<h3>About me</h3>
+<p class="big-text">I am from India and now study MSc Business Analytics at Esade in Barcelona. Before this, I studied business in Bengaluru, worked at EY in Mumbai, and ran a large data project at Sprint-Tech.</p>
+</section>
+<section class="page" data-page="experience" tabindex="-1">
 <h3>Experience &amp; Education</h3>
 <ul class="list">
 <li class="row"><div class="left">Sep 2026 — Oct 2027</div><div><h4>MSc Business Analytics · Esade</h4><p>Currently studying in Barcelona.</p><ul class="pills"><li>Current</li><li>Python</li><li>Machine learning</li><li>Cloud</li></ul></div></li>
@@ -96,14 +124,11 @@ h4 a{color:inherit;text-decoration:none}
 <li class="row"><div class="left">Mar 2024 — Sep 2024</div><div><h4>Analyst, People Consulting · EY</h4><p>Mapped 500+ job roles after 50+ interviews with leaders.</p><ul class="pills"><li>Interviews</li><li>Role mapping</li><li>Oracle HRMS</li></ul></div></li>
 </ul>
 </section>
-<section id="projects">
+<section class="page" data-page="projects" tabindex="-1">
 <h3>Projects</h3>
-<ul class="list">
-<li class="row"><div class="left"><svg class="thumb" viewBox="0 0 120 68" aria-hidden="true"><path stroke="#a8936b" stroke-width="9" d="M18 58V40M38 58V30M58 58V46M78 58V18M98 58V26"/></svg></div><div><h4>Airbnb price prediction</h4><p>Typical price error of €56. Each host is only in training or only in testing, so the score is fair.</p><ul class="pills"><li>Python</li><li>scikit-learn</li><li>Team project</li></ul></div></li>
-<li class="row"><div class="left"><svg class="thumb" viewBox="0 0 120 68" aria-hidden="true"><g fill="none" stroke="#a8936b" stroke-width="2"><path d="M26 34h20M74 34h20"/><rect x="8" y="24" width="18" height="20"/><circle cx="60" cy="34" r="14"/><rect x="94" y="24" width="18" height="20"/></g></svg></div><div><h4>Hit song predictor API</h4><p>Put a given, pre-trained model online. Any app can call it, and every prediction is saved.</p><ul class="pills"><li>Lambda</li><li>API Gateway</li><li>S3</li><li>DynamoDB</li></ul></div></li>
-</ul>
+<article class="project"><svg class="thumb" viewBox="0 0 120 68" aria-hidden="true"><path stroke="#a8936b" stroke-width="9" d="M18 58V40M38 58V30M58 58V46M78 58V18M98 58V26"/></svg><div><h4>Airbnb price prediction</h4><dl><dt>Question</dt><dd>What price should a listing have, and is it low, medium or high?</dd><dt>Method</dt><dd>Random forest models. Each host is only in training or only in testing, so the score is fair.</dd><dt>Result</dt><dd>Typical price error of €56. Price group right 65% of the time.</dd></dl><ul class="pills"><li>Python</li><li>scikit-learn</li><li>Team project</li></ul></div></article><article class="project"><svg class="thumb" viewBox="0 0 120 68" aria-hidden="true"><g fill="none" stroke="#a8936b" stroke-width="2"><path d="M26 34h20M74 34h20"/><rect x="8" y="24" width="18" height="20"/><circle cx="60" cy="34" r="14"/><rect x="94" y="24" width="18" height="20"/></g></svg><div><h4>Hit song predictor API</h4><dl><dt>Question</dt><dd>How likely is a new song to reach the top 100?</dd><dt>Method</dt><dd>Put a given, pre-trained model online on AWS. Every prediction is saved.</dd><dt>Result</dt><dd>A web service that any app can call.</dd></dl><ul class="pills"><li>Lambda</li><li>API Gateway</li><li>S3</li><li>DynamoDB</li></ul></div></article>
 </section>
-<section id="beyond">
+<section class="page" data-page="beyond" tabindex="-1">
 <h3>Beyond work</h3>
 <ul class="list">
 <li class="row"><div class="left">Football</div><div><h4>Clubs</h4><p>Played for clubs in Bengaluru and Mumbai.</p></div></li>
@@ -112,16 +137,21 @@ h4 a{color:inherit;text-decoration:none}
 </ul>
 </section>
 </main>
-</div>
 <script>
 const root=document.documentElement;
 addEventListener('pointermove',e=>{root.style.setProperty('--x',e.clientX+'px');root.style.setProperty('--y',e.clientY+'px')});
 const box=document.querySelector('.petals');
 for(let i=0;i<14;i++){const p=document.createElement('i');p.style.left=Math.random()*110+'%';p.style.animationDuration=12+Math.random()*14+'s';p.style.animationDelay=-Math.random()*20+'s';box.append(p)}
-const links=[...document.querySelectorAll('nav a')];
-const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.hash==='#'+e.target.id))}),{rootMargin:'-30% 0px -60% 0px'});
-document.querySelectorAll('section').forEach(s=>seen.observe(s));
-[[4,62,70],[40,6,34],[47,78,22],[91,22,90],[88,70,44],[33,90,54],[95,48,18]].forEach(([x,y,w],i)=>{const d=document.createElement('div');d.className='shard';d.style.cssText=`left:${x}%;top:${y}%;width:${w}px;height:${w*.7}px;animation-duration:${7+i}s;clip-path:polygon(0 38%,24% 8%,61% 0,100% 31%,78% 52%,86% 80%,47% 100%,31% 66%,9% 71%)`;document.body.append(d)});
+const pages=[...document.querySelectorAll('.page')];
+function show(focus){
+  const page=pages.find(p=>'#'+p.dataset.page===location.hash)||pages[0];
+  pages.forEach(p=>p.classList.toggle('on',p===page));
+  document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+page.dataset.page?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  scrollTo({top:0,behavior:'instant'});
+  if(focus)page.focus({preventScroll:true});
+}
+addEventListener('hashchange',()=>show(true));
+show(false);
 </script>
 </body>
 </html>
