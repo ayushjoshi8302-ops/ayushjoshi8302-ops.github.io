@@ -1,0 +1,17 @@
+:root { --bg: #fbfaf7; --card: #fff; --text: #1d2330; --muted: #5d6575; --accent: #003b7a; --line: #e6e3dc; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #12151b; --card: #1a1f28; --text: #e8eaf0; --muted: #9aa3b5; --accent: #7db4ff; --line: #2b313d; }
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, sans-serif; max-width: 720px; margin: 0 auto; padding: 56px 20px; }
+h1 { font-size: 2.4rem; line-height: 1.2; }
+h2 { font-size: 1.3rem; margin: 48px 0 16px; }
+h3 { font-size: 1.1rem; margin-bottom: 6px; }
+.lead { font-size: 1.25rem; margin-top: 8px; }
+.sub, .tags, .soon, footer { color: var(--muted); }
+nav { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 20px; }
+a { color: var(--accent); }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+.tags { font-size: .85rem; margin-top: 8px; }
+footer { margin-top: 56px; font-size: .85rem; }
